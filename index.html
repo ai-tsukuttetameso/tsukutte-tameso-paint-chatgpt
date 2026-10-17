@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="開いてすぐに描ける、日本語のお絵描きアプリ。画像も描いた絵も、ブラウザーの中だけで。"><title>おてがるペイント</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23eb715b'/%3E%3Cpath d='M12 28l3-9L27 7l6 6-12 12z' fill='white'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="つくってためそ ペイント ChatGPT版。ChatGPTで作った日本語のお絵描きアプリ（学習・検証目的の非公式作品）。画像と描画内容はブラウザー内で処理します。"><title>つくってためそ ペイント ChatGPT版</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23eb715b'/%3E%3Cpath d='M12 28l3-9L27 7l6 6-12 12z' fill='white'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
 <body>
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
 <symbol id="i-pen" viewBox="0 0 24 24"><path d="m15 5 4 4M4 20l5-1L20 8a2.8 2.8 0 0 0-4-4L5 15zM5 15l4 4"/></symbol>
@@ -17,9 +17,9 @@
 <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
 <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/></symbol>
 </defs></svg>
-<div class="app">
+<div class="app" aria-label="つくってためそ ペイント ChatGPT版">
 <header class="topbar">
- <a class="brand" href="./" aria-label="おてがるペイント ホーム"><span class="brandmark"><svg><use href="#i-pen"/></svg></span><span>おてがるペイント<small>ひらめきを、気軽に。</small></span></a>
+ <a class="brand" href="./" aria-label="つくってためそ ペイント ChatGPT版 ホーム"><span class="brandmark"><svg><use href="#i-pen"/></svg></span><span class="brand-copy"><span class="brand-title">つくってためそ ペイント</span><small><b class="edition">ChatGPT版</b><span>ひらめきを、気軽に。</span></small></span></a>
  <nav class="actions" aria-label="ファイルと編集">
  <button id="new"><svg><use href="#i-new"/></svg><span>新規作成</span></button><button id="open"><svg><use href="#i-open"/></svg><span>画像を開く</span></button><span class="divider"></span><button id="undo" disabled title="元に戻す（Ctrl / ⌘ + Z）"><svg><use href="#i-undo"/></svg><span>元に戻す</span></button><button id="redo" disabled title="やり直す（Ctrl / ⌘ + Shift + Z）"><svg><use href="#i-redo"/></svg><span>やり直す</span></button><button id="save" class="primary"><svg><use href="#i-save"/></svg><span>PNG保存</span></button>
  </nav>
@@ -44,6 +44,7 @@
 <div class="width-section"><div class="section-title"><label for="width">線の太さ</label><output id="width-value" for="width">4 px</output></div><div class="width-controls"><span class="thin-dot"></span><input id="width" type="range" min="1" max="48" step="1" value="4" aria-label="線の太さ"><span class="thick-dot"></span></div><div class="width-presets" aria-label="太さのプリセット"><button data-width="2">細め</button><button data-width="4" class="active">ふつう</button><button data-width="12">太め</button><button data-width="28">極太</button></div></div>
 <div class="selection-section"><div class="section-title">いまの道具</div><div class="selection"><span class="selection-icon"><svg id="selected-icon"><use href="#i-pen"/></svg></span><span><strong id="tool-name">ペン</strong><span class="hex"><i id="color-dot"></i><span id="color-value">#303B45</span></span></span></div></div></section>
 <footer><span><svg><use href="#i-lock"/></svg>絵も画像も、このブラウザーの中だけに。</span><span>思いつくまま、描いてみよう。</span></footer>
+<p class="legal-note">ChatGPTで制作した、学習・検証目的の非公式作品です。OpenAIの公式アプリではありません。ChatGPTはOpenAIの商標です。</p>
 </div>
 <input type="file" id="image-input" accept="image/png,image/jpeg" hidden>
 <div id="notice" class="notice" role="alert" hidden></div>

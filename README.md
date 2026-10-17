@@ -1,8 +1,8 @@
-# おてがるペイント
+# つくってためそ ペイント ChatGPT版
 
-開いてすぐに描ける、日本語のお絵描きWebアプリです。HTML・CSS・JavaScriptとCanvas APIだけで動きます。
+ChatGPTで制作した、開いてすぐに描ける日本語のお絵描きWebアプリです。HTML・CSS・JavaScriptとCanvas APIだけで動きます。
 
-**[おてがるペイントを使う](https://ai-tsukuttetameso.github.io/otegaru-paint/)**
+**[つくってためそ ペイント ChatGPT版を使う](https://ai-tsukuttetameso.github.io/tsukutte-tameso-paint-chatgpt/)**
 
 ログイン・インストール・外部APIは不要です。読み込んだ画像と描画内容はブラウザー内で処理し、サーバーへ送信しません。GitHub Pagesはアプリの静的ファイルを配信します。
 
@@ -57,3 +57,9 @@ python3 -m http.server 8765 --bind 127.0.0.1
 - `VERIFICATION.md` — 確認項目と未確認の環境
 
 GitHub Pagesは`main`ブランチのルートから配信します。アプリの3ファイルを更新すれば再公開されます。
+
+## 制作について
+
+学習・検証目的の非公式作品です。OpenAIの公式アプリではありません。ChatGPTはOpenAIの商標です。
+
+シリーズの命名は「つくってためそ ［アプリの種類］ ［制作サービス］版」、リポジトリ名は `tsukutte-tameso-［種類］-［サービス］` にそろえています。

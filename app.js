@@ -134,7 +134,7 @@
     }catch(err){notify(err.message==='large'?'画像の解像度が大きすぎます。4,000万画素以下の画像を選んでください。':'画像を読み込めませんでした。PNGまたはJPEGの画像を選び直してください。',true);}
     finally{if(url)URL.revokeObjectURL(url);busy=false;controls();}
   });
-  function savePNG(){if(busy||stroke)return;canvas.toBlob(blob=>{if(!blob){notify('PNGを作成できませんでした。もう一度お試しください。',true);return;}const url=URL.createObjectURL(blob),a=document.createElement('a'),now=new Date();a.href=url;a.download='おてがるペイント_'+now.getFullYear()+String(now.getMonth()+1).padStart(2,'0')+String(now.getDate()).padStart(2,'0')+'_'+String(now.getHours()).padStart(2,'0')+String(now.getMinutes()).padStart(2,'0')+'.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);notify('PNGのダウンロードを開始しました。');},'image/png');}
+  function savePNG(){if(busy||stroke)return;canvas.toBlob(blob=>{if(!blob){notify('PNGを作成できませんでした。もう一度お試しください。',true);return;}const url=URL.createObjectURL(blob),a=document.createElement('a'),now=new Date();a.href=url;a.download='つくってためそ_ペイント_ChatGPT版_'+now.getFullYear()+String(now.getMonth()+1).padStart(2,'0')+String(now.getDate()).padStart(2,'0')+'_'+String(now.getHours()).padStart(2,'0')+String(now.getMinutes()).padStart(2,'0')+'.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);notify('PNGのダウンロードを開始しました。');},'image/png');}
   $('save').addEventListener('click',savePNG);
   document.addEventListener('keydown',e=>{
     if($('confirm-dialog').open||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;
